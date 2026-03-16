@@ -1,0 +1,144 @@
+/* remove margens padrão do navegador */
+@import url('https:fonts.googleapis..comcss2?family=Poppins:wght@300;400;500;700;800;&display=swap');
+*{ 
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+/* fundo agora com um tom azul marinho, bem escuro para parecer app de música */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f79fef;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+}
+
+.container .card {
+ position: relative;
+ width: 320px;
+ height: 440px;
+ /* Sombras ajustadas para um brilho sutil azulado */ 
+ box-shadow: inset 2px 2px 2px rgb(255, 255, 255), inset -5px -5px 15px rgb(255, 255, 255), 5px 5px 15px rgb(252, 252, 252);
+border-radius: 15px;
+margin: 30px;
+}
+.container .card .box {
+position: absolute;
+top: 20px; 
+left: 20px;
+right: 20px;
+bottom: 20px;
+background: #fa90e3da;/* Fundo interno um pouco mais claro que o body */
+border: 2px solid #ffffff;
+border-radius: 30px;
+display:flex;
+justify-content: center;
+align-items: center;
+transition: 0.5s;
+}
+.container .card:hover .box {
+    transform: translateY(-50px);
+    background: linear-gradient(45deg, #ff5d5d, #f10487);
+    box-shadow: 0 15px 35px rgba(rgb(255, 255, 255), rgb(255, 255, 255), rgb(255, 255, 255), alpha); 
+}
+.container .card .box .content{
+    padding: 20px;
+    text-align: center;
+}
+*/* Estilização so ícone musical */
+.container .card .box .content .icon {
+ font-size: 4em;
+  color: #b22ef0 ; /* cor inicial roxa */
+  margin-bottom: 10px;
+}
+/* No hover, o ícone fica branco para destacar no gradiente */
+.container .card:hover .box .content .icon{
+    color:#fff;
+    transform:scale(1.1);
+}
+.container .card .box .content h2{
+    position:absolute;
+    top: -5px;
+    right: 5px;
+    font-size: 4em;
+    color:rgba(255, 255, 255, 0.3);
+
+}
+.container .card .box .content h3{
+    font-size: 0.98em;
+    color: #000000;
+    margin-bottom: 10 px;
+}
+.container .card .box .content p {
+    font-size: 0.98em;
+    font-weight: 300;
+    color: #000000;
+    line-height: 1.6; 
+    transition: 0.5s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
